@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bruma-black text-bruma-cream antialiased;
+  }
+
+  ::selection {
+    @apply bg-bruma-gold/30 text-bruma-cream;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-bruma-black;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-bruma-gold/30;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-bruma-gold/50;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
