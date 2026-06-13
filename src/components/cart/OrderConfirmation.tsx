@@ -16,7 +16,7 @@ export function OrderConfirmation() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[120] bg-bruma-black/90 backdrop-blur-md"
+            className="fixed inset-0 z-[120] bg-branza-black/90 backdrop-blur-md"
           />
 
           <motion.div
@@ -26,20 +26,20 @@ export function OrderConfirmation() {
             transition={{ duration: 0.5 }}
             className="fixed inset-0 z-[130] flex items-center justify-center p-4"
           >
-            <div className="w-full max-w-md rounded-sm border border-gold bg-bruma-surface p-8 text-center md:p-12">
+            <div className="w-full max-w-md rounded-branza border border-warm bg-branza-green-dark p-8 text-center md:p-12">
               <motion.div
                 initial={{ scale: 0 }}
                 animate={{ scale: 1 }}
                 transition={{ delay: 0.2, type: "spring", stiffness: 200 }}
-                className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full border-2 border-bruma-gold bg-bruma-gold/10"
+                className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full border-2 border-branza-green bg-branza-green/10"
               >
-                <Check className="h-10 w-10 text-bruma-gold" strokeWidth={1.5} />
+                <Check className="h-10 w-10 text-branza-green" strokeWidth={1.5} />
               </motion.div>
 
-              <h2 className="font-display text-2xl text-bruma-gold md:text-3xl">
+              <h2 className="font-display text-2xl text-branza-warm md:text-3xl">
                 ¡Pedido Enviado!
               </h2>
-              <p className="mt-4 font-sans text-sm leading-relaxed text-bruma-muted md:text-base">
+              <p className="mt-4 font-sans text-sm leading-relaxed text-branza-muted md:text-base">
                 Tu pedido ha sido enviado correctamente por WhatsApp.
               </p>
 

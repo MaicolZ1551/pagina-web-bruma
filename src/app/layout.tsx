@@ -3,6 +3,7 @@ import {
   Playfair_Display,
   Cormorant_Garamond,
   Inter,
+  Great_Vibes,
 } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
@@ -32,21 +33,30 @@ const inter = Inter({
   display: "swap",
 });
 
+const greatVibes = Great_Vibes({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-great-vibes",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  title: "Bruma Restaurante | Experiencias Gastronómicas Premium",
+  title: "Branza Burger & Steakhouse | Sabores que te hacen volver",
   description:
-    "Experiencias gastronómicas memorables entre el mar, el fuego y la elegancia. Restaurante de alta cocina con ingredientes premium y cocina de autor.",
+    "Hamburguesas artesanales, carnes premium y momentos para compartir. Un steakhouse moderno, elegante y familiar donde querrás volver.",
   keywords: [
-    "restaurante premium",
-    "alta cocina",
-    "Bruma Restaurante",
-    "gastronomía",
+    "burger",
+    "steakhouse",
+    "hamburguesas",
+    "carnes",
+    "Branza",
+    "restaurante",
     "reservas",
   ],
   openGraph: {
-    title: "Bruma Restaurante",
+    title: "Branza Burger & Steakhouse",
     description:
-      "Experiencias gastronómicas memorables entre el mar, el fuego y la elegancia.",
+      "Hamburguesas artesanales, carnes premium y momentos para compartir.",
     type: "website",
     locale: "es_CO",
   },
@@ -60,7 +70,7 @@ export default function RootLayout({
   return (
     <html
       lang="es"
-      className={`${playfair.variable} ${cormorant.variable} ${inter.variable}`}
+      className={`${playfair.variable} ${cormorant.variable} ${inter.variable} ${greatVibes.variable}`}
     >
       <body className="font-sans">
         <SocialBar />

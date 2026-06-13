@@ -79,7 +79,7 @@ export function OrderModal() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] bg-bruma-black/80 backdrop-blur-sm"
+            className="fixed inset-0 z-[100] bg-branza-black/80 backdrop-blur-sm"
             onClick={closeOrderModal}
           />
 
@@ -88,22 +88,22 @@ export function OrderModal() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 40 }}
             transition={{ duration: 0.4 }}
-            className="fixed inset-x-4 top-[5%] z-[110] mx-auto max-h-[90vh] max-w-lg overflow-y-auto rounded-sm border border-gold bg-bruma-surface shadow-premium md:inset-x-auto md:top-[10%]"
+            className="fixed inset-x-4 top-[5%] z-[110] mx-auto max-h-[90vh] max-w-lg overflow-y-auto rounded-branza border border-warm bg-branza-green-dark shadow-premium md:inset-x-auto md:top-[10%]"
           >
-            <div className="sticky top-0 flex items-center gap-4 border-b border-gold bg-bruma-surface px-6 py-5">
+            <div className="sticky top-0 flex items-center gap-4 border-b border-warm bg-branza-green-dark px-6 py-5">
               <button
                 onClick={closeOrderModal}
-                className="text-bruma-muted transition-colors hover:text-bruma-gold"
+                className="text-branza-muted transition-colors hover:text-branza-warm"
                 aria-label="Volver"
               >
                 <ArrowLeft className="h-5 w-5" />
               </button>
-              <h2 className="flex-1 font-display text-lg tracking-wide text-bruma-cream">
+              <h2 className="flex-1 font-display text-lg tracking-wide text-branza-cream">
                 Realizar Pedido
               </h2>
               <button
                 onClick={closeOrderModal}
-                className="text-bruma-muted transition-colors hover:text-bruma-gold"
+                className="text-branza-muted transition-colors hover:text-branza-warm"
                 aria-label="Cerrar"
               >
                 <X className="h-5 w-5" />
@@ -111,14 +111,14 @@ export function OrderModal() {
             </div>
 
             <form onSubmit={handleSubmit} className="p-6">
-              <div className="mb-6 flex rounded-sm border border-gold p-1">
+              <div className="mb-6 flex rounded-branza border border-warm p-1">
                 <button
                   type="button"
                   onClick={() => setOrderType("restaurante")}
-                  className={`flex-1 rounded-sm py-3 font-sans text-xs uppercase tracking-wider transition-all duration-300 ${
+                  className={`flex-1 rounded-branza py-3 font-sans text-xs uppercase tracking-wider transition-all duration-300 ${
                     orderType === "restaurante"
-                      ? "bg-bruma-gold text-bruma-black"
-                      : "text-bruma-muted hover:text-bruma-cream"
+                      ? "bg-branza-green text-branza-cream"
+                      : "text-branza-muted hover:text-branza-cream"
                   }`}
                 >
                   En el Restaurante
@@ -126,10 +126,10 @@ export function OrderModal() {
                 <button
                   type="button"
                   onClick={() => setOrderType("domicilio")}
-                  className={`flex-1 rounded-sm py-3 font-sans text-xs uppercase tracking-wider transition-all duration-300 ${
+                  className={`flex-1 rounded-branza py-3 font-sans text-xs uppercase tracking-wider transition-all duration-300 ${
                     orderType === "domicilio"
-                      ? "bg-bruma-gold text-bruma-black"
-                      : "text-bruma-muted hover:text-bruma-cream"
+                      ? "bg-branza-green text-branza-cream"
+                      : "text-branza-muted hover:text-branza-cream"
                   }`}
                 >
                   A Domicilio
@@ -138,7 +138,7 @@ export function OrderModal() {
 
               <div className="space-y-4">
                 <div>
-                  <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-bruma-muted">
+                  <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-branza-muted">
                     Nombre Completo
                   </label>
                   <Input
@@ -150,7 +150,7 @@ export function OrderModal() {
                 </div>
 
                 <div>
-                  <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-bruma-muted">
+                  <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-branza-muted">
                     Teléfono
                   </label>
                   <Input
@@ -164,7 +164,7 @@ export function OrderModal() {
 
                 {orderType === "restaurante" ? (
                   <div>
-                    <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-bruma-muted">
+                    <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-branza-muted">
                       Número de Mesa
                     </label>
                     <Input
@@ -177,7 +177,7 @@ export function OrderModal() {
                 ) : (
                   <>
                     <div>
-                      <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-bruma-muted">
+                      <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-branza-muted">
                         Dirección
                       </label>
                       <Input
@@ -189,7 +189,7 @@ export function OrderModal() {
                     </div>
 
                     <div>
-                      <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-bruma-muted">
+                      <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-branza-muted">
                         Método de Pago
                       </label>
                       <div className="flex gap-2">
@@ -198,10 +198,10 @@ export function OrderModal() {
                             key={method.value}
                             type="button"
                             onClick={() => setMetodoPago(method.value)}
-                            className={`flex-1 rounded-sm border py-2.5 font-sans text-xs uppercase tracking-wider transition-all duration-300 ${
+                            className={`flex-1 rounded-branza border py-2.5 font-sans text-xs uppercase tracking-wider transition-all duration-300 ${
                               metodoPago === method.value
-                                ? "border-bruma-gold bg-bruma-gold/10 text-bruma-gold"
-                                : "border-gold text-bruma-muted hover:text-bruma-cream"
+                                ? "border-branza-green bg-branza-green/10 text-branza-warm"
+                                : "border-warm text-branza-muted hover:text-branza-cream"
                             }`}
                           >
                             {method.label}
@@ -213,7 +213,7 @@ export function OrderModal() {
                 )}
 
                 <div>
-                  <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-bruma-muted">
+                  <label className="mb-2 block font-sans text-xs uppercase tracking-wider text-branza-muted">
                     Observaciones (Opcional)
                   </label>
                   <Textarea
@@ -224,14 +224,14 @@ export function OrderModal() {
                 </div>
               </div>
 
-              <div className="mt-6 rounded-sm border border-gold bg-bruma-black/40 p-4">
-                <h3 className="font-serif text-base text-bruma-cream">
+              <div className="mt-6 rounded-branza border border-warm bg-branza-black/40 p-4">
+                <h3 className="font-sans text-sm uppercase tracking-wider text-branza-cream">
                   Resumen del pedido
                 </h3>
-                <p className="mt-1 font-sans text-sm text-bruma-muted">
+                <p className="mt-1 font-sans text-sm text-branza-muted">
                   {itemCount} {itemCount === 1 ? "producto" : "productos"}
                 </p>
-                <p className="mt-2 font-display text-xl text-bruma-gold">
+                <p className="mt-2 font-display text-xl text-branza-warm">
                   {formatPrice(total)}
                 </p>
               </div>
@@ -243,10 +243,10 @@ export function OrderModal() {
                 className="mt-6 w-full"
               >
                 <MessageCircle className="h-5 w-5" />
-                Enviar Pedido
+                Enviar por WhatsApp
               </Button>
 
-              <p className="mt-3 text-center font-sans text-[11px] text-bruma-muted/60">
+              <p className="mt-3 text-center font-sans text-[11px] text-branza-muted/60">
                 Tu pedido se enviará por WhatsApp al restaurante
               </p>
             </form>

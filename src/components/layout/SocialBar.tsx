@@ -44,7 +44,7 @@ export function SocialBar() {
       transition={{ duration: 0.8, delay: 1.2 }}
       className="fixed left-4 top-1/2 z-40 hidden -translate-y-1/2 flex-col gap-3 md:flex lg:left-6"
     >
-      <div className="flex flex-col items-center gap-3 rounded-full border border-gold bg-bruma-black/60 px-2.5 py-4 backdrop-blur-md">
+      <div className="flex flex-col items-center gap-3 rounded-full border border-warm bg-branza-black/60 px-2.5 py-4 backdrop-blur-md">
         {socialItems.map(({ key, icon: Icon, label }) => {
           const href = SOCIAL_LINKS[key];
           return (
@@ -57,7 +57,7 @@ export function SocialBar() {
               onClick={(e) => {
                 if (!href) e.preventDefault();
               }}
-              className="group flex h-9 w-9 items-center justify-center rounded-full text-bruma-muted transition-all duration-300 hover:text-bruma-gold hover:shadow-gold-glow"
+              className="group flex h-9 w-9 items-center justify-center rounded-full text-branza-warm transition-all duration-300 hover:text-branza-green hover:shadow-green-glow"
             >
               <Icon className="h-4 w-4 transition-transform duration-300 group-hover:scale-110" />
             </a>

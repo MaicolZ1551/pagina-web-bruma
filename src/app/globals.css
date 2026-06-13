@@ -8,11 +8,11 @@
   }
 
   body {
-    @apply bg-bruma-black text-bruma-cream antialiased;
+    @apply bg-branza-black text-branza-cream antialiased;
   }
 
   ::selection {
-    @apply bg-bruma-gold/30 text-bruma-cream;
+    @apply bg-branza-green/30 text-branza-cream;
   }
 
   ::-webkit-scrollbar {
@@ -20,15 +20,15 @@
   }
 
   ::-webkit-scrollbar-track {
-    @apply bg-bruma-black;
+    @apply bg-branza-black;
   }
 
   ::-webkit-scrollbar-thumb {
-    @apply rounded-full bg-bruma-gold/30;
+    @apply rounded-full bg-branza-green/30;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    @apply bg-bruma-gold/50;
+    @apply bg-branza-green/50;
   }
 }
 

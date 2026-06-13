@@ -19,7 +19,7 @@ export function MobileNav() {
   );
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 border-t border-gold bg-bruma-black/95 backdrop-blur-xl md:hidden">
+    <nav className="fixed bottom-0 left-0 right-0 z-50 border-t border-warm bg-branza-black/95 backdrop-blur-xl md:hidden">
       <div className="flex items-center justify-around px-2 py-2">
         {navItems.map((item) => {
           if (item.isCart) {
@@ -27,14 +27,14 @@ export function MobileNav() {
               <button
                 key={item.label}
                 onClick={openCart}
-                className="relative flex flex-col items-center gap-1 px-3 py-2 text-bruma-muted transition-colors hover:text-bruma-gold"
+                className="relative flex flex-col items-center gap-1 px-3 py-2 text-branza-muted transition-colors hover:text-branza-warm"
               >
                 <item.icon className="h-5 w-5" />
                 <span className="font-sans text-[10px] uppercase tracking-wider">
                   {item.label}
                 </span>
                 {hydrated && itemCount > 0 && (
-                  <span className="absolute right-1 top-0 flex h-4 w-4 items-center justify-center rounded-full bg-bruma-gold text-[9px] font-bold text-bruma-black">
+                  <span className="absolute right-1 top-0 flex h-4 w-4 items-center justify-center rounded-full bg-branza-green text-[9px] font-bold text-branza-cream">
                     {itemCount}
                   </span>
                 )}
@@ -46,7 +46,7 @@ export function MobileNav() {
             <a
               key={item.label}
               href={item.href}
-              className="flex flex-col items-center gap-1 px-3 py-2 text-bruma-muted transition-colors hover:text-bruma-gold"
+              className="flex flex-col items-center gap-1 px-3 py-2 text-branza-muted transition-colors hover:text-branza-warm"
             >
               <item.icon className="h-5 w-5" />
               <span className="font-sans text-[10px] uppercase tracking-wider">

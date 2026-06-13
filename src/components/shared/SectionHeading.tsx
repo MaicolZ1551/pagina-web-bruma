@@ -27,14 +27,14 @@ export function SectionHeading({
           align === "left" && "items-start text-left"
         )}
       >
-        <span className="font-sans text-xs uppercase tracking-[0.3em] text-bruma-gold">
+        <span className="font-sans text-xs uppercase tracking-[0.3em] text-branza-warm">
           {label}
         </span>
-        <h2 className="font-display text-4xl font-light leading-tight text-bruma-cream md:text-5xl lg:text-[3.5rem]">
+        <h2 className="font-display text-4xl font-light leading-tight text-branza-cream md:text-5xl lg:text-[3.5rem]">
           {title}
         </h2>
         {description && (
-          <p className="max-w-2xl font-sans text-base leading-relaxed text-bruma-muted md:text-lg">
+          <p className="max-w-2xl font-sans text-base leading-relaxed text-branza-cream-muted md:text-lg">
             {description}
           </p>
         )}

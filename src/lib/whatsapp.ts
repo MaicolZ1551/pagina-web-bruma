@@ -32,7 +32,7 @@ export function buildWhatsAppMessage(
 
   let message = `━━━━━━━━━━━━━━
 
-BRUMA RESTAURANTE
+BRANZA BURGER & STEAKHOUSE
 
 Tipo de pedido:
 ${tipoPedido}

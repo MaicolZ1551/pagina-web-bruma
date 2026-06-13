@@ -15,16 +15,16 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       <button
         ref={ref}
         className={cn(
-          "inline-flex items-center justify-center gap-2 font-sans font-medium tracking-wide transition-all duration-300 disabled:pointer-events-none disabled:opacity-50",
+          "inline-flex items-center justify-center gap-2 rounded-branza font-sans font-medium tracking-wide transition-all duration-300 disabled:pointer-events-none disabled:opacity-50",
           variant === "primary" &&
-            "bg-bruma-gold text-bruma-black hover:bg-bruma-gold-light hover:shadow-gold-glow hover:scale-[1.02]",
+            "bg-branza-green text-branza-cream hover:bg-branza-green-secondary hover:shadow-green-glow hover:scale-[1.02]",
           variant === "outline" &&
-            "border border-bruma-gold/40 text-bruma-gold bg-transparent hover:bg-bruma-gold/10 hover:border-bruma-gold hover:shadow-gold-glow hover:scale-[1.02]",
+            "border border-warm text-branza-cream bg-transparent hover:border-branza-green/50 hover:bg-branza-green/10 hover:shadow-green-glow hover:scale-[1.02]",
           variant === "ghost" &&
-            "text-bruma-cream hover:text-bruma-gold hover:bg-bruma-gold/5",
+            "text-branza-cream hover:text-branza-warm hover:bg-branza-green/5",
           size === "sm" && "px-4 py-2 text-xs uppercase",
           size === "md" && "px-6 py-3 text-sm uppercase",
-          size === "lg" && "px-8 py-4 text-sm uppercase",
+          size === "lg" && "px-8 py-4 text-sm uppercase tracking-[0.1em]",
           className
         )}
         {...props}

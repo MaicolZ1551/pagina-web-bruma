@@ -11,7 +11,7 @@ const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(
     return (
       <textarea
         className={cn(
-          "flex min-h-[100px] w-full rounded-sm border border-gold bg-bruma-surface px-4 py-3 font-sans text-sm text-bruma-cream placeholder:text-bruma-muted/60 transition-colors duration-300 focus:border-bruma-gold/50 focus:outline-none focus:ring-1 focus:ring-bruma-gold/20 resize-none",
+          "flex min-h-[100px] w-full rounded-branza border border-warm bg-branza-surface px-4 py-3 font-sans text-sm text-branza-cream placeholder:text-branza-muted/60 transition-colors duration-300 focus:border-branza-green/50 focus:outline-none focus:ring-1 focus:ring-branza-green/20 resize-none",
           className
         )}
         ref={ref}

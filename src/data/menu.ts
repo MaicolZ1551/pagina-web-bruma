@@ -54,7 +54,7 @@ export const MENU_PRODUCTS: MenuProduct[] = [
   // Cortes de Carne
   {
     id: "corte_001",
-    nombre: "Picanha Bruma",
+    nombre: "Picanha Branza",
     descripcion: "Corte premium a la parrilla, chimichurri y papas rústicas.",
     precio: 68000,
     categoria: "cortes",
@@ -83,7 +83,7 @@ export const MENU_PRODUCTS: MenuProduct[] = [
   // Bebidas
   {
     id: "bebida_001",
-    nombre: "Old Fashioned Bruma",
+    nombre: "Old Fashioned Branza",
     descripcion: "Whisky premium, bitter artesanal, azúcar y twist de naranja.",
     precio: 28000,
     categoria: "bebidas",

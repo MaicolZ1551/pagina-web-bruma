@@ -9,31 +9,40 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bruma: {
-          black: "#050505",
-          "black-soft": "#0A0A0A",
-          "black-muted": "#101010",
-          surface: "#121212",
-          "surface-hover": "#161616",
-          "surface-elevated": "#1A1A1A",
-          gold: "#C8A26A",
-          "gold-light": "#D4B07B",
-          "gold-dark": "#B68C54",
-          cream: "#F3EEE8",
-          muted: "#BEB8B0",
+        branza: {
+          black: "#060806",
+          "black-soft": "#080A08",
+          "black-muted": "#0B0F0B",
+          surface: "#0E1610",
+          "surface-hover": "#112014",
+          "surface-elevated": "#15281A",
+          green: "#355E3B",
+          "green-secondary": "#27442D",
+          "green-dark": "#1B2F1F",
+          cream: "#F7F3EC",
+          "cream-soft": "#F2EEE7",
+          "cream-muted": "#E9E2D8",
+          warm: "#DCC5A0",
+          "warm-dark": "#CDB28A",
+          muted: "#A89B8A",
         },
       },
       fontFamily: {
         display: ["var(--font-playfair)", "serif"],
         serif: ["var(--font-cormorant)", "serif"],
         sans: ["var(--font-inter)", "sans-serif"],
+        script: ["var(--font-great-vibes)", "cursive"],
       },
       borderColor: {
-        gold: "rgba(212, 176, 123, 0.15)",
+        warm: "rgba(220, 197, 160, 0.15)",
+      },
+      borderRadius: {
+        branza: "0.375rem",
       },
       boxShadow: {
         premium: "0 25px 50px -12px rgba(0, 0, 0, 0.8)",
-        "gold-glow": "0 0 30px rgba(200, 162, 106, 0.15)",
+        "green-glow": "0 0 30px rgba(53, 94, 59, 0.2)",
+        "warm-glow": "0 0 20px rgba(220, 197, 160, 0.1)",
       },
       transitionDuration: {
         premium: "500ms",

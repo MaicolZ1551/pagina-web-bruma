@@ -32,49 +32,49 @@ export function Contacto() {
   return (
     <section
       id="contacto"
-      className="relative bg-bruma-black py-20 md:py-28 lg:py-32"
+      className="relative bg-branza-black py-20 md:py-28 lg:py-32"
     >
       <div className="mx-auto max-w-[1920px] px-4 md:px-8 lg:px-12">
         <SectionHeading
           label="Contacto"
           title="Visítanos"
-          description="Estamos listos para recibirte y ofrecerte una experiencia excepcional."
+          description="Estamos listos para recibirte. Ven con amigos, familia o pareja."
         />
 
         <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">
           <FadeIn direction="right">
-            <div className="space-y-6">
-              <div className="flex items-start gap-4 rounded-sm border border-gold bg-bruma-surface p-6 transition-all duration-300 hover:border-bruma-gold/40">
-                <MapPin className="mt-1 h-5 w-5 shrink-0 text-bruma-gold" />
+            <div className="space-y-5">
+              <div className="flex items-start gap-4 rounded-branza border border-warm bg-branza-green-dark p-6 transition-all duration-300 hover:border-branza-green/40">
+                <MapPin className="mt-1 h-5 w-5 shrink-0 text-branza-warm" />
                 <div>
-                  <h3 className="font-serif text-lg text-bruma-cream">
+                  <h3 className="font-sans text-sm uppercase tracking-wide text-branza-cream">
                     Dirección
                   </h3>
-                  <p className="mt-1 font-sans text-sm text-bruma-muted">
+                  <p className="mt-1 font-sans text-sm text-branza-muted">
                     {RESTAURANT_INFO.address}
                   </p>
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 rounded-sm border border-gold bg-bruma-surface p-6 transition-all duration-300 hover:border-bruma-gold/40">
-                <Phone className="mt-1 h-5 w-5 shrink-0 text-bruma-gold" />
+              <div className="flex items-start gap-4 rounded-branza border border-warm bg-branza-green-dark p-6 transition-all duration-300 hover:border-branza-green/40">
+                <Phone className="mt-1 h-5 w-5 shrink-0 text-branza-warm" />
                 <div>
-                  <h3 className="font-serif text-lg text-bruma-cream">
+                  <h3 className="font-sans text-sm uppercase tracking-wide text-branza-cream">
                     Teléfono
                   </h3>
-                  <p className="mt-1 font-sans text-sm text-bruma-muted">
+                  <p className="mt-1 font-sans text-sm text-branza-muted">
                     {RESTAURANT_INFO.phone}
                   </p>
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 rounded-sm border border-gold bg-bruma-surface p-6 transition-all duration-300 hover:border-bruma-gold/40">
-                <Clock className="mt-1 h-5 w-5 shrink-0 text-bruma-gold" />
+              <div className="flex items-start gap-4 rounded-branza border border-warm bg-branza-green-dark p-6 transition-all duration-300 hover:border-branza-green/40">
+                <Clock className="mt-1 h-5 w-5 shrink-0 text-branza-warm" />
                 <div>
-                  <h3 className="font-serif text-lg text-bruma-cream">
+                  <h3 className="font-sans text-sm uppercase tracking-wide text-branza-cream">
                     Horario
                   </h3>
-                  <p className="mt-1 font-sans text-sm text-bruma-muted">
+                  <p className="mt-1 font-sans text-sm text-branza-muted">
                     {RESTAURANT_INFO.schedule}
                   </p>
                 </div>
@@ -93,7 +93,7 @@ export function Contacto() {
                       onClick={(e) => {
                         if (!href) e.preventDefault();
                       }}
-                      className="flex h-11 w-11 items-center justify-center rounded-full border border-gold text-bruma-muted transition-all duration-300 hover:border-bruma-gold hover:text-bruma-gold hover:shadow-gold-glow"
+                      className="flex h-11 w-11 items-center justify-center rounded-full border border-warm text-branza-warm transition-all duration-300 hover:border-branza-green hover:text-branza-green hover:shadow-green-glow"
                     >
                       <Icon className="h-4 w-4" />
                     </a>
@@ -104,10 +104,10 @@ export function Contacto() {
           </FadeIn>
 
           <FadeIn direction="left" delay={0.2}>
-            <div className="flex aspect-[4/3] items-center justify-center rounded-sm border border-gold bg-bruma-surface lg:aspect-auto lg:min-h-[400px]">
+            <div className="flex aspect-[4/3] items-center justify-center rounded-branza border border-warm bg-branza-green-dark lg:aspect-auto lg:min-h-[400px]">
               <div className="text-center">
-                <MapPin className="mx-auto h-12 w-12 text-bruma-gold/30" />
-                <p className="mt-4 font-serif text-lg italic text-bruma-muted/60">
+                <MapPin className="mx-auto h-12 w-12 text-branza-warm/30" />
+                <p className="mt-4 font-serif text-lg italic text-branza-muted/60">
                   Mapa — próximamente
                 </p>
               </div>

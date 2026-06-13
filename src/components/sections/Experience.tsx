@@ -1,33 +1,28 @@
 "use client";
 
-import { Leaf, ChefHat, Sparkles, HeartHandshake } from "lucide-react";
+import { Beef, Flame, Users, Star } from "lucide-react";
 import { FadeIn } from "@/components/shared/FadeIn";
-import { SectionHeading } from "@/components/shared/SectionHeading";
 
-const experiences = [
+const values = [
   {
-    icon: Leaf,
-    title: "Ingredientes Premium",
-    description:
-      "Seleccionamos los mejores productos del mar y la tierra para cada creación.",
+    icon: Beef,
+    title: "Ingredientes Frescos",
+    description: "Seleccionamos los mejores insumos para cada hamburguesa y corte.",
   },
   {
-    icon: ChefHat,
-    title: "Cocina de Autor",
-    description:
-      "Técnicas refinadas y recetas únicas que definen nuestra identidad culinaria.",
+    icon: Flame,
+    title: "Sabor que Une",
+    description: "Recetas que conectan personas alrededor de la mesa.",
   },
   {
-    icon: Sparkles,
-    title: "Experiencia Exclusiva",
-    description:
-      "Un ambiente íntimo y sofisticado diseñado para momentos inolvidables.",
+    icon: Users,
+    title: "Para Compartir en Familia",
+    description: "Un lugar pensado para disfrutar con amigos y seres queridos.",
   },
   {
-    icon: HeartHandshake,
-    title: "Atención Personalizada",
-    description:
-      "Servicio impecable que anticipa cada detalle de tu visita.",
+    icon: Star,
+    title: "Experiencia Branza",
+    description: "Ambiente acogedor, servicio cercano y momentos memorables.",
   },
 ];
 
@@ -35,26 +30,23 @@ export function Experience() {
   return (
     <section
       id="experiencia"
-      className="relative bg-bruma-black-soft py-20 md:py-28 lg:py-32"
+      className="relative bg-branza-black-soft py-16 md:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-[1920px] px-4 md:px-8 lg:px-12">
-        <SectionHeading
-          label="La Experiencia"
-          title="Más que una cena, un ritual"
-          description="Cada detalle está pensado para elevar tu experiencia gastronómica a un nivel excepcional."
-        />
-
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-          {experiences.map((item, i) => (
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+          {values.map((item, i) => (
             <FadeIn key={item.title} delay={i * 0.1} direction="up">
-              <div className="group flex h-full flex-col items-center rounded-sm border border-gold bg-bruma-surface p-8 text-center transition-all duration-500 hover:border-bruma-gold/40 hover:bg-bruma-surface-hover hover:shadow-gold-glow hover:scale-[1.02] md:p-10">
-                <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-full border border-bruma-gold/30 bg-bruma-black transition-all duration-500 group-hover:border-bruma-gold group-hover:shadow-gold-glow">
-                  <item.icon className="h-7 w-7 text-bruma-gold" strokeWidth={1.5} />
+              <div className="group flex h-full flex-col items-center rounded-branza border border-warm bg-branza-green-dark px-6 py-8 text-center transition-all duration-500 hover:border-branza-green/40 hover:shadow-green-glow hover:scale-[1.02] md:px-8 md:py-10">
+                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-full border border-warm transition-all duration-500 group-hover:border-branza-green group-hover:shadow-green-glow">
+                  <item.icon
+                    className="h-6 w-6 text-branza-warm"
+                    strokeWidth={1.5}
+                  />
                 </div>
-                <h3 className="font-serif text-xl text-bruma-cream md:text-2xl">
+                <h3 className="font-sans text-xs uppercase tracking-[0.15em] text-branza-cream md:text-sm">
                   {item.title}
                 </h3>
-                <p className="mt-4 font-sans text-sm leading-relaxed text-bruma-muted">
+                <p className="mt-3 font-sans text-sm leading-relaxed text-branza-muted">
                   {item.description}
                 </p>
               </div>

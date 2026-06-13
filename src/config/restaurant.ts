@@ -7,10 +7,10 @@
 export const RESTAURANT_WHATSAPP = "";
 
 export const RESTAURANT_INFO = {
-  name: "Bruma Restaurante",
-  tagline: "Somos marineros, expertos en el arte de cocinar.",
+  name: "Branza Burger & Steakhouse",
+  tagline: "Burger & Steakhouse",
   address: "Calle Principal #123, Ciudad",
   phone: "+57 300 000 0000",
   schedule: "Lun – Dom: 12:00 PM – 11:00 PM",
-  email: "contacto@brumarestaurante.com",
+  email: "contacto@branza.com",
 } as const;

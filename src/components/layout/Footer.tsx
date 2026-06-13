@@ -27,24 +27,44 @@ const socialItems = [
   { key: "whatsapp" as const, icon: WhatsAppIcon },
 ];
 
+const footerLinks = [
+  { href: "#inicio", label: "Inicio" },
+  { href: "#menu", label: "Menú" },
+  { href: "#nosotros", label: "Nosotros" },
+  { href: "#reservas", label: "Reservas" },
+  { href: "#contacto", label: "Contacto" },
+];
+
 export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-gold bg-bruma-black">
+    <footer className="border-t border-warm bg-branza-black">
       <div className="mx-auto max-w-[1920px] px-4 py-12 md:px-8 lg:px-12">
         <FadeIn>
           <div className="flex flex-col items-center gap-8 md:flex-row md:justify-between">
             <div className="text-center md:text-left">
-              <h3 className="font-display text-2xl tracking-[0.15em] text-bruma-cream">
-                BRUMA
+              <h3 className="font-display text-xl tracking-[0.12em] text-branza-cream md:text-2xl">
+                BRANZA
               </h3>
-              <p className="mt-1 font-serif text-sm italic text-bruma-muted">
-                Restaurante
+              <p className="mt-1 font-sans text-[10px] uppercase tracking-[0.25em] text-branza-muted">
+                Burger & Steakhouse
               </p>
             </div>
 
-            <div className="flex items-center gap-4">
+            <nav className="hidden items-center gap-6 md:flex">
+              {footerLinks.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  className="font-sans text-xs uppercase tracking-[0.15em] text-branza-muted transition-colors hover:text-branza-warm"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </nav>
+
+            <div className="flex items-center gap-3">
               {socialItems.map(({ key, icon: Icon }) => {
                 const href = SOCIAL_LINKS[key];
                 return (
@@ -56,7 +76,7 @@ export function Footer() {
                     onClick={(e) => {
                       if (!href) e.preventDefault();
                     }}
-                    className="flex h-10 w-10 items-center justify-center rounded-full border border-gold text-bruma-muted transition-all duration-300 hover:border-bruma-gold hover:text-bruma-gold hover:shadow-gold-glow"
+                    className="flex h-9 w-9 items-center justify-center rounded-full border border-warm text-branza-warm transition-all duration-300 hover:border-branza-green hover:text-branza-green hover:shadow-green-glow"
                   >
                     <Icon className="h-4 w-4" />
                   </a>
@@ -65,8 +85,8 @@ export function Footer() {
             </div>
           </div>
 
-          <div className="mt-8 border-t border-gold pt-8 text-center">
-            <p className="font-sans text-xs text-bruma-muted">
+          <div className="mt-8 border-t border-warm pt-8 text-center">
+            <p className="font-sans text-xs text-branza-muted">
               © {year} {RESTAURANT_INFO.name}. Todos los derechos reservados.
             </p>
           </div>
